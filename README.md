@@ -20,6 +20,6 @@ URL-nya tetap. Yang berubah isinya, begitu kamu menekan "Simpan & terbitkan".
 Atau pakai CLI: `npm i -g netlify-cli && npm install && netlify deploy --prod`.
 
 ## Catatan
-- Script bawaan ada di `default.lua`. Kalau kamu ganti file itu, jalankan `npm run gen` (otomatis juga saat install).
+- Script bawaan ada di `default.lua`. Kalau kamu ganti file itu, jalankan `npm run gen`.
 - Tombol "Reset ke bawaan" mengembalikan ke `default.lua`. Versi lama tersimpan di Riwayat (30 terakhir).
 - Isi `/raw` bisa dibaca siapa saja yang tahu URL-nya. Jangan taruh rahasia di dalam script.

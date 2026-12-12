@@ -7,7 +7,6 @@
     "@netlify/blobs": "^8.1.0"
   },
   "scripts": {
-    "gen": "node scripts/gen-default.mjs",
-    "postinstall": "node scripts/gen-default.mjs"
+    "gen": "node scripts/gen-default.mjs"
   }
 }
